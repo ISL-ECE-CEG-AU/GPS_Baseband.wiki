@@ -12,29 +12,29 @@ The following is the list of Linux command sequence to install and setup the Env
 
 // Once git is installed , clone the repo 
  
-$ git clone https://github.com/ISL-ECE-CEG-AU/GPS_Baseband.git
+`$ git clone https://github.com/ISL-ECE-CEG-AU/GPS_Baseband.git`
 
-$ cd GPS_Baseband
+`$ cd GPS_Baseband`
 
 // Install the caravel-lite repo 
 
-$ make install 
+`$ make install `
 
 // Install sky130nm pdk
 
-$ export SKYWATER_COMMIT=c094b6e83a4f9298e47f696ec5a7fd53535ec5eb
+`$ export SKYWATER_COMMIT=c094b6e83a4f9298e47f696ec5a7fd53535ec5eb`
 
-$ export PDK_ROOT=/home/babu/projects/GPS_Baseband/sk130pdk 
+`$ export PDK_ROOT=/home/babu/projects/GPS_Baseband/sk130pdk `
 
-$ make pdk
+`$ make pdk`
 
 // Set OPENLANE_ROOT
 
-$ export OPENLANE_ROOT=/home/babu/projects/GPS_Baseband/eda_tool
+`$ export OPENLANE_ROOT=/home/babu/projects/GPS_Baseband/eda_tool`
 
 // Before installing OpenLane tool , check whether docker command is installed 
 
-$ which docker 
+`$ which docker `
 
 // If docker is not installed , install it using the steps mentioned in the link 
 [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
@@ -43,12 +43,12 @@ or
 
 // install Openlane EDA Tools
 
-$ make openlane
+`$ make openlane`
 
 // Run the ASIC Flow with the default user_proj_example , make sure that the flow completes without error 
 
-$ cd openlane 
+`$ cd openlane `
 
-$ make user_proj_example
+`$ make user_proj_example`
 
-$ make user_project_wrapper
+`$ make user_project_wrapper`
