@@ -1,14 +1,14 @@
 The following is the list of Linux command sequence to install and setup the Environment , the line starting with "$" are linux commands and the line starting with "//" are description 
  
-$ mkdir projects
+`$ mkdir projects`
 
-$ which git 
+`$ which git `
 
 // If you are not getting the git install path , you have to install git using the following commands 
 
-$ sudo apt update
+`$ sudo apt update`
 
-$ sudo apt install git
+`$ sudo apt install git`
 
 // Once git is installed , clone the repo 
  
