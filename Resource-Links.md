@@ -18,6 +18,7 @@
 1. [OpenLANE Github link](https://github.com/efabless/OpenLane)
 2. [OpenLANE Documentation](https://openlane.readthedocs.io/en/latest/)
 3. [OpenLANE Configuration Variables](https://openlane.readthedocs.io/en/latest/configuration/README.html)
+4. [OpenLANE FAQ](https://github.com/The-OpenROAD-Project/OpenLane/wiki)
 ### Youtube Links
 1. [[FOSSi Dial-Up] Mohamed Shalan - OpenLane, A Digital ASIC Flow for SkyWater 130nm Open PDK](https://www.youtube.com/watch?v=Vhyv0eq_mLU)
 2. [OpenLane Overview](https://www.youtube.com/watch?v=d0hPdkYg5QI)
