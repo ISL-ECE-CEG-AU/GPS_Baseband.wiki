@@ -21,7 +21,7 @@ $ cd GPS_Baseband
 $ make install 
 
 // Download sk130pdk.tar.gz from the google Drive : [Google Drive Link](https://drive.google.com/drive/folders/1UvUBrWBDPebylZM7YWYYoa6Shjdpoc1V?usp=sharing )
-// and copy it to GPS_Baseband directory
+ and copy it to GPS_Baseband directory
 
 $ tar xvzf sk130pdk.tar.gz 
 
