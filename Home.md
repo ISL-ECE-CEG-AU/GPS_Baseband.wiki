@@ -8,36 +8,6 @@ The  communication interface between the ASIC portion of the GPS engine and the 
 
 Matlab code corresponding to the  receiver architecture of  Fig.2  has been developed    has been tested extensively with real time GPS signals captured at IF and multiple bit precisions for each of the blocks. The proposed receiver architecture has also been tested over many years with realizations in multiple Cyclone, Stratix, Virtex and Zynq FPGAs. The FPGA  versions have been tested by interfacing them to the GP2015 RF Front End as well as AD9364  programmable  RF front end for SDRs. So for the proposed GPS Engine, only codes that have been verified over many years in hardware will be used. This  work is carried out solely by students,  executed over many  years by with contributions from multiple batches of students. The present proposal will also be executed by current second and third year undergraduate students with help from alumni.  With suitable modifications in the RF front end module, the proposed GPS Engine can also be used for the IRNSS (L1 band and S band) which also as the same signal structure as  that of GPS. Once the digital backend is validated, in the next open source tool and tape out opportunity, another student team would propose   the design  GPS RF Front End ASIC. Once this GPS  platform  is ready, optimizations for power, area and integration with other sensors  for IOT and other applications  will be taken up subsequently.
 
-GPS_Engine_Fig_1
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-GPS_Engine_Fig_2
-
- 
-
- 
-
- 
-
- 
-
-GPS_Engine_Fig_3
-
- 
-
- 
-
 Team:
 
 (Associated with Dept. of ECE, College of ENgg., Guindy, Anna Univ. Chennai, INDIA)
