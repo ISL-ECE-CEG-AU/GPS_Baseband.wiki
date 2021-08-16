@@ -1,4 +1,4 @@
-## Caravel Details 
+# Caravel Details 
 ### Resource Links  
 1. [Caravel User Project Overview](https://caravel-user-project.readthedocs.io/en/latest/)
 2. [Architecture details  of Caravel “harness” SoC](https://caravel-harness.readthedocs.io/en/latest/index.html)
@@ -9,11 +9,11 @@
 2. [Efabless Caravel ASIC harness IRQ demo](https://www.youtube.com/watch?v=pPgnVBguNW8)
 3. [Open MPW Program - MPW-TWO Walkthrough](https://www.youtube.com/watch?v=jBrBqhVNgDo&t=2033s)
 
-## RISCV CPU - picorv32 Details
+# RISCV CPU - picorv32 Details
 ### Resource Links
 1. [picorv32 github link](https://github.com/cliffordwolf/picorv32)
 
-## OpenLANE Details
+# OpenLANE Details
 ### Resource Links
 1. [OpenLANE Github link](https://github.com/efabless/OpenLane)
 2. [OpenLANE Documentation](https://openlane.readthedocs.io/en/latest/)
@@ -22,7 +22,7 @@
 1. [[FOSSi Dial-Up] Mohamed Shalan - OpenLane, A Digital ASIC Flow for SkyWater 130nm Open PDK](https://www.youtube.com/watch?v=Vhyv0eq_mLU)
 2. [OpenLane Overview](https://www.youtube.com/watch?v=d0hPdkYg5QI)
 
-## Sky130nm PDK Details 
+# Sky130nm PDK Details 
 ### Resource Links
 1. [SkyWater Open Source PDK Github Link](https://github.com/google/skywater-pdk)
 2. [SkyWater SKY130 PDK’s documentation](https://skywater-pdk.readthedocs.io/en/latest/)
