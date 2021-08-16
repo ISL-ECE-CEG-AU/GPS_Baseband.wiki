@@ -1,7 +1,7 @@
 The following is the list of Linux command sequence to install and setup the Environment , the line starting with "#" are linux commands and the line starting with "//" are description 
  
-mkdir projects
-which git 
+$ mkdir projects
+$ which git 
 
 // If you are not getting the git install path , you have to install git using the following commands 
 
@@ -46,6 +46,6 @@ make openlane
 
 // Run the ASIC Flow with the default user_proj_example , make sure that the flow completes without error 
 
-cd openlane 
-make user_proj_example
-make user_project_wrapper
+$ cd openlane 
+$ make user_proj_example
+$ make user_project_wrapper
