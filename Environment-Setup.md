@@ -33,7 +33,7 @@ $ pwd
 
 $ export PDK_ROOT=/home/babu/projects/GPS_Baseband/sk130pdk
 
-# cd ../
+$ cd ../
 
 // Set OPENLANE_ROOT
 
