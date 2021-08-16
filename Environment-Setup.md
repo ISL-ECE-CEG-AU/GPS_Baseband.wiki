@@ -20,20 +20,13 @@ $ cd GPS_Baseband
 
 $ make install 
 
-// Download sk130pdk.tar.gz from the google Drive : [Google Drive Link](https://drive.google.com/drive/folders/1UvUBrWBDPebylZM7YWYYoa6Shjdpoc1V?usp=sharing )
- and copy it to GPS_Baseband directory
+// Install sky130nm pdk
 
-$ tar xvzf sk130pdk.tar.gz 
+$ export SKYWATER_COMMIT=c094b6e83a4f9298e47f696ec5a7fd53535ec5eb
 
-$ cd sk130pdk
+$ export PDK_ROOT=/home/babu/projects/GPS_Baseband/sk130pdk 
 
-$ pwd 
-
-// Set PDK_ROOT to pwd  
-
-$ export PDK_ROOT=/home/babu/projects/GPS_Baseband/sk130pdk
-
-$ cd ../
+$ make pdk
 
 // Set OPENLANE_ROOT
 
