@@ -1,6 +1,7 @@
 The following is the list of Linux command sequence to install and setup the Environment , the line starting with "#" are linux commands and the line starting with "//" are description 
  
 $ mkdir projects
+
 $ which git 
 
 // If you are not getting the git install path , you have to install git using the following commands 
