@@ -20,7 +20,13 @@ The following is the list of Linux command sequence to install and setup the Env
 
 `$ make install `
 
-// Install sky130nm pdk
+// Change to root to install sky130nm pdk and OpenLANE Tool 
+
+`$ sudo -i`
+
+// cd to GPS_Baseband Folder 
+
+`cd /home/babu/projects/GPS_Baseband`
 
 `$ export SKYWATER_COMMIT=c094b6e83a4f9298e47f696ec5a7fd53535ec5eb`
 
