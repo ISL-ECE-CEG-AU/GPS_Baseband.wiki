@@ -26,7 +26,7 @@ The following is the list of Linux command sequence to install and setup the Env
 
 // cd to GPS_Baseband Folder 
 
-`cd /home/babu/projects/GPS_Baseband`
+`$ cd /home/babu/projects/GPS_Baseband`
 
 `$ export SKYWATER_COMMIT=c094b6e83a4f9298e47f696ec5a7fd53535ec5eb`
 
