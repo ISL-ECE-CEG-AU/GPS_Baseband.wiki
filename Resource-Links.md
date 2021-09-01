@@ -31,3 +31,6 @@
 ### Youtube Links
 1. [[FOSSi Dial-Up] Tim Ansell - Skywater PDK: Fully open source manufacturable PDK for a 130nm process](https://www.youtube.com/watch?v=EczW2IWdnOM)
 2. [Solid-State Circuits Directions Workshop: Democratizing IC Design](https://www.youtube.com/watch?v=H3cNznN8VXo) 
+
+# Other Useful links 
+1. VHDL to Verilog Conversion utility : [https://github.com/pliu6/vhd2vl](https://github.com/pliu6/vhd2vl)
