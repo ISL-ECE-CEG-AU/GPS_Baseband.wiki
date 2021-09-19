@@ -34,3 +34,4 @@
 
 # Other Useful links 
 1. VHDL to Verilog Conversion utility : [https://github.com/pliu6/vhd2vl](https://github.com/pliu6/vhd2vl)
+2. [Complete Informative Video Links](https://docs.google.com/spreadsheets/d/1fM301JZe_2h0-mTfyahFGRWqt3fDhnnSe2X3_pM5GKI/)
